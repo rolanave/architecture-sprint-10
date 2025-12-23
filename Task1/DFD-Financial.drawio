@@ -1,0 +1,53 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" modified="2025-12-15T23:21:49.811Z" etag="wwbItW4pTOH2C4cXHEcj" version="24.6.4" type="device">
+  <diagram id="5rYHfQFdhZlwuY6Qx-Cz" name="DFD - Платежи">
+    <mxGraphModel dx="2475" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yGEfqpdpOlZGRJ-xzPEu-1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Кассир&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1600" y="100" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="0bBC0XC992MccYRygLCd-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="MunNMMTKtygWjiO_1e2n-1" target="0bBC0XC992MccYRygLCd-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1070" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MunNMMTKtygWjiO_1e2n-1" value="&lt;div&gt;Платежи&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Финансовое Хранилище данных&lt;div&gt;(Excel table, Сканы)&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="1" vertex="1">
+          <mxGeometry x="-1160" y="90" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="MunNMMTKtygWjiO_1e2n-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="yGEfqpdpOlZGRJ-xzPEu-1" target="ezrmGp7fd7gnVk983UGL-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ezrmGp7fd7gnVk983UGL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="ezrmGp7fd7gnVk983UGL-1" target="MunNMMTKtygWjiO_1e2n-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ezrmGp7fd7gnVk983UGL-1" value="ККМ" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1390" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ezrmGp7fd7gnVk983UGL-3" value="Платежи" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1490" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VxrfeWI_NmhxGzNPfAJ1-1" value="Информация о принятии денежных средств&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;(TCP/IP-OLE)&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1260" y="50" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="of3N1VziIuLvQBBEZIVK-1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Бухгалтер&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1570" y="310" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="0bBC0XC992MccYRygLCd-1" value="1C-торговля" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1310" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0bBC0XC992MccYRygLCd-3" value="данные о платежах" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1140" y="330" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ApNShdzUwwlAE7II_oqe-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.6;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="0bBC0XC992MccYRygLCd-1" target="of3N1VziIuLvQBBEZIVK-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tpx-MM-TOOtIiZOKOkD7-1" value="Обработанные платежи" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1410" y="340" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

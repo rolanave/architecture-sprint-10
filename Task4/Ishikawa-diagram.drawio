@@ -1,0 +1,247 @@
+<mxfile host="Electron" modified="2025-12-23T23:43:27.422Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" etag="Z1C-wDgdsu-seevxGtD3" version="24.6.4" type="device">
+  <diagram name="Страница — 1" id="-pkhE2x6JV39VxDXj75D">
+    <mxGraphModel dx="1853" dy="768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ChIJEF96yTOHr6t133IM-3" value="" style="endArrow=classic;html=1;rounded=0;strokeWidth=5;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-170" y="340" as="sourcePoint" />
+            <mxPoint x="850" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-4" value="миграция&lt;div&gt;на новую систему&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="810" y="294" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-5" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=3;" parent="1" target="ChIJEF96yTOHr6t133IM-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="340" as="sourcePoint" />
+            <mxPoint x="90" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-6" value="Инфраструктура" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="-1" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-7" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=3;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="601" y="340" as="sourcePoint" />
+            <mxPoint x="414" y="125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-8" value="Программное&amp;nbsp;&lt;div&gt;обеспечение&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="370" y="90" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-9" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=3;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="206" y="340" as="sourcePoint" />
+            <mxPoint x="-24" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-10" value="Интеграции" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="-72" y="555" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-11" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=3;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="515" y="340" as="sourcePoint" />
+            <mxPoint x="285" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-12" value="Персонал" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="253" y="555" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-13" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=3;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="795" y="340" as="sourcePoint" />
+            <mxPoint x="565" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-14" value="Процессы" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="525" y="555" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-15" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-52" y="291" as="sourcePoint" />
+            <mxPoint x="248" y="291" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-16" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="356" y="314" as="sourcePoint" />
+            <mxPoint x="576" y="314" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-17" value="выбранное ПО не соответствует по сложности поставленным задачам&lt;div&gt;(сложное и дорогое)&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="339" y="274" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-18" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="223" y="410" as="sourcePoint" />
+            <mxPoint x="443" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-19" value="нехватка квалификации команды&amp;nbsp; для работы с выбранным стеком технологий" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="205" y="380" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-20" value="ограничение ресурсов контейнеризации" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-12" y="264" width="273" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-21" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-84" y="243" as="sourcePoint" />
+            <mxPoint x="207" y="243" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-22" value="ошибки в конфигурации&amp;nbsp;&lt;span style=&quot;background-color: initial;&quot;&gt;оркестрации&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-22" y="220" width="283" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-23" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-120" y="204" as="sourcePoint" />
+            <mxPoint x="174" y="204" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-24" value="недостаточная безопасность&amp;nbsp;&lt;span style=&quot;background-color: initial;&quot;&gt;инфраструктуры&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-103" y="180" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-25" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-107" y="130" as="sourcePoint" />
+            <mxPoint x="113" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-26" value="недостаточная пропускная&lt;div&gt;способность внутренней сети&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-80" y="100" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-27" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="167" y="460" as="sourcePoint" />
+            <mxPoint x="387" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-28" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="490" y="420.05" as="sourcePoint" />
+            <mxPoint x="710" y="420.05" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-29" value="несоответствие процессов&lt;div&gt;выбранному решению&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="520" y="385.5" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-30" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="422" y="484.5" as="sourcePoint" />
+            <mxPoint x="642" y="484.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-31" value="недостаточное покрытие нагрузочными тестами" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="475" y="454.5" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-32" value="нежеление персонала следовать &lt;span style=&quot;background-color: initial;&quot;&gt;выбранному процессам&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="93" y="438" width="335" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-37" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-56.5" y="380" as="sourcePoint" />
+            <mxPoint x="163.5" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-38" value="ошибки интеграции" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1" y="356" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-39" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-124" y="439.44" as="sourcePoint" />
+            <mxPoint x="96" y="439.44" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-40" value="использование устаревших интерфейсов&amp;nbsp;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-127" y="410" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-41" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-174" y="500" as="sourcePoint" />
+            <mxPoint x="46" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-42" value="прекращение поддержки используемых компонент" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-251" y="470" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-43" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="97" y="528" as="sourcePoint" />
+            <mxPoint x="317" y="528" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-44" value="несоответствие структуры&lt;div&gt;огранизации компонентам решения&amp;nbsp;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="103" y="500" width="224" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-45" value="увеличение пропускной способности сети, переработка архитектуры для уменьшения потоков данных между компонентами" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-110" y="140" width="284" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-47" value="увеличение ресурсов выделенных на систему,&lt;div&gt;оптимизация узких мест, использование кеширования,&lt;/div&gt;&lt;div&gt;использование публичных клаудных&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-54" y="290" width="323" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-48" value="дополнительное тестирование деплоймент схем" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-80" y="234" width="323" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-49" value="подключение автоматических аудитов безопасности" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-131" y="194" width="323" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-50" value="автоматические интеграционные тесты&amp;nbsp;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-88.5" y="370" width="274.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-52" value="внедрение процесса обновления версий&lt;div&gt;компонент до последних&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-151.25" y="440" width="274.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-53" value="внедрение процесса обновления версий&lt;div&gt;компонент до последних&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-204" y="500" width="274.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-54" value="набор персонала с опытом работы в&lt;div&gt;&amp;nbsp;выбранном стеке, обучение персонала&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="190.25" y="410" width="274.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-55" value="доработка процессов, обучение персонала,&lt;div&gt;мотивирование персонала использовать процессы&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="87" y="460" width="358" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-57" value="изменение структуры команд,&lt;div&gt;изменение решения&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="103" y="530" width="187" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-58" value="&lt;div&gt;обновление процессов&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="526.5" y="415.5" width="187" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-59" value="&lt;div&gt;автоматизация нагрузочных тестов, доработка процессов для включения нужных нагрузочных тестов&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="390" y="494.5" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-60" value="выбор более простого решения" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="356" y="314" width="274.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-61" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="286" y="234" as="sourcePoint" />
+            <mxPoint x="506" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-62" value="выбранное ПО не соответствует по сложности поставленным задачам&lt;div&gt;(недостаточно функциональное или гибкое)&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="269" y="194" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-63" value="выбор более мощного решения" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="302" y="228" width="274.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-64" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-171" y="60" as="sourcePoint" />
+            <mxPoint x="49" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-65" value="Слишком высокая стоимость начального капекса" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-151" y="30" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ChIJEF96yTOHr6t133IM-66" value="использование IaaS, SaaS, PaaS моделей для&lt;div&gt;&amp;nbsp;снижения начального капекса&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#51c313;" parent="1" vertex="1">
+          <mxGeometry x="-204" y="60" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VA4YqkLejDCv6W33GV4m-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="ChIJEF96yTOHr6t133IM-4" target="ChIJEF96yTOHr6t133IM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
