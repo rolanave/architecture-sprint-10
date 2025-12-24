@@ -1,0 +1,140 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" modified="2025-12-15T23:01:50.422Z" etag="MWIBG0UKm1LDU3_2Rv2O" version="24.6.4" type="device">
+  <diagram id="fp84FqnAGyRuVy0mQefe" name="DFD - Персональная медицинская информация">
+    <mxGraphModel dx="2475" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1510" y="520" as="sourcePoint" />
+            <mxPoint x="-1240" y="520" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1350" y="520" />
+              <mxPoint x="-1350" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-2" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Лечащий&amp;nbsp;&lt;/div&gt;&lt;div&gt;врач&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1620" y="450" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-4" value="&lt;div&gt;&lt;b&gt;Хранилище&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;(медицианские карты, обезличенная)&lt;/b&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="-960" y="580" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-6" target="1mpSsLz0QsfyiwuMeLGV-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1150" y="570" />
+              <mxPoint x="-1150" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-6" value="Портал&amp;nbsp;&lt;div&gt;Врача&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1240" y="470" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-9" target="1mpSsLz0QsfyiwuMeLGV-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1565" y="845" />
+              <mxPoint x="-1180" y="845" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-9" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Клиент&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1620" y="720" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-11" value="Добавляет диагноз и лечение&lt;div&gt;в медицинску карту&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1490" y="517" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-13" target="1mpSsLz0QsfyiwuMeLGV-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1210" y="710" />
+              <mxPoint x="-1210" y="710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-13" target="1mpSsLz0QsfyiwuMeLGV-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-13" target="1mpSsLz0QsfyiwuMeLGV-32">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-970" y="790" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1150" y="710" />
+              <mxPoint x="-950" y="710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-13" value="Appach NiFi" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1240" y="610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-14" value="Tag: Medical&amp;nbsp;&lt;div&gt;....&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-1105" y="620" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-17" target="1mpSsLz0QsfyiwuMeLGV-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1180" y="670" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1180" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-17" value="Портал&amp;nbsp;&lt;div&gt;Клиента&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1240" y="765" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-19" value="&lt;div&gt;Может получить доступ&amp;nbsp;&lt;/div&gt;&lt;div&gt;(диагнозы, рекомендации по лечению от врача&lt;span style=&quot;background-color: initial;&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1480" y="760" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.845;entryY=0.43;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryPerimeter=0;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-6" target="1mpSsLz0QsfyiwuMeLGV-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1500" y="530" as="sourcePoint" />
+            <mxPoint x="-1230" y="530" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1240" y="480" />
+              <mxPoint x="-1527" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-22" value="&lt;div&gt;Читает информацию из медицинской карты&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1490" y="468" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-24" value="&lt;div&gt;Читает информацию из медицинской карты&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1370" y="560" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-26" value="Добавляет диагноз и лечение&lt;div&gt;в медицинску карту&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1165" y="560" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-28" value="&lt;div&gt;Может добавить информацию о хронических заболеваниях и загрузить результаты обследовний из других клиник&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1480" y="828" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-30" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-13" target="1mpSsLz0QsfyiwuMeLGV-4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1040" y="690" as="sourcePoint" />
+            <mxPoint x="-990" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-32" target="1mpSsLz0QsfyiwuMeLGV-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-32" value="BI и другие аналитические&amp;nbsp;&lt;div&gt;тулы&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1010" y="760" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-33" value="1. Трансформирует&amp;nbsp;&lt;span style=&quot;background-color: initial;&quot;&gt;входные форматы&lt;/span&gt;&lt;div&gt;(сканирует входящие документы)&lt;/div&gt;&lt;div&gt;&amp;nbsp;2. Назначает тег Medical для медицинских данных&lt;/div&gt;&lt;div&gt;3, При доступе проверяет, что у запрашивающего достаточно прав на чтение/обновление этих данных&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="-1560" y="602.5" width="310" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="1mpSsLz0QsfyiwuMeLGV-34" target="1mpSsLz0QsfyiwuMeLGV-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-34" value="Портал&amp;nbsp;&lt;div&gt;Аналитика&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-840" y="765" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-36" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Аналитик&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-650" y="720" width="110" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

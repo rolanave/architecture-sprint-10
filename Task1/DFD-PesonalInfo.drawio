@@ -1,0 +1,81 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" modified="2025-12-15T22:49:43.611Z" etag="gdOpCqmN8VuTd7IFUcUl" version="24.6.4" type="device">
+  <diagram id="l-qjITp3WjZNSEO6rSif" name="DFD - Персональная информация">
+    <mxGraphModel dx="2475" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="U0cxlWAAAruG6f17QCXX-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="D85L5PjPeHKQeuhq2YZy-1" target="U0cxlWAAAruG6f17QCXX-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D85L5PjPeHKQeuhq2YZy-1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Администратор&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1630" y="120" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="vSYejJ0pyKJAWO4oLQBx-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="U0cxlWAAAruG6f17QCXX-8" target="vSYejJ0pyKJAWO4oLQBx-3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1220.96" y="239.70000000000005" as="targetPoint" />
+            <mxPoint x="-1350" y="260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vSYejJ0pyKJAWO4oLQBx-3" value="&lt;div&gt;&lt;b&gt;Хранилище&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;(персональная информация)&lt;/b&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="1" vertex="1">
+          <mxGeometry x="-990" y="300" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="U0cxlWAAAruG6f17QCXX-1" target="U0cxlWAAAruG6f17QCXX-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-1" value="Портал&amp;nbsp;&lt;div&gt;Администратора&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1250" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="U0cxlWAAAruG6f17QCXX-2" target="D85L5PjPeHKQeuhq2YZy-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="U0cxlWAAAruG6f17QCXX-2" target="U0cxlWAAAruG6f17QCXX-12" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1575" y="550" />
+              <mxPoint x="-1190" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-2" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Клиент&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1630" y="390" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-4" value="1&amp;nbsp; Заполняет&lt;div&gt;договор,&amp;nbsp;&lt;/div&gt;&lt;div&gt;2. Просит обновить&amp;nbsp;&lt;span style=&quot;background-color: initial;&quot;&gt;персональные данные&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;3. Просит удалить персональные данные&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1640" y="270" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-6" value="Добавляет или обновляет персональные данные&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;(ФИО, Обращение,&lt;/div&gt;&lt;div&gt;Адрес, Контактную информацию,&amp;nbsp;&lt;/div&gt;&lt;div&gt;скан паспорта, договора)&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1510" y="155" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="U0cxlWAAAruG6f17QCXX-8" target="U0cxlWAAAruG6f17QCXX-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-8" value="Appach NiFi" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1250" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-9" value="Tag: Personal&amp;nbsp;&lt;div&gt;....&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="-1120" y="290" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-11" value="Сохраняет или обновляет персональные данные&lt;div&gt;(ФИО, Обращение,&lt;/div&gt;&lt;div&gt;Адрес, Контактную информацию,&amp;nbsp;&lt;/div&gt;&lt;div&gt;скан паспорта, договора)&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1210" y="220" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="U0cxlWAAAruG6f17QCXX-12" target="U0cxlWAAAruG6f17QCXX-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-12" value="Портал&amp;nbsp;&lt;div&gt;Клиента&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1250" y="435" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=82.5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" parent="1" source="vSYejJ0pyKJAWO4oLQBx-3" target="U0cxlWAAAruG6f17QCXX-8" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-980" y="370" as="targetPoint" />
+            <mxPoint x="-1120" y="320" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-16" value="&lt;div&gt;Может получить доступ&amp;nbsp;&lt;/div&gt;&lt;div&gt;(ФИО, Обращение,&lt;/div&gt;&lt;div&gt;Адрес, Контактную информацию,&amp;nbsp;&lt;/div&gt;&lt;div&gt;скан паспорта, договора)&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1500" y="450" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="U0cxlWAAAruG6f17QCXX-18" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Удалить данные о себе&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1490" y="530" width="210" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

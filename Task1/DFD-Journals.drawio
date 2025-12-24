@@ -1,0 +1,87 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" modified="2025-12-15T23:20:51.350Z" etag="RxgroPpiwdepa7FXVlTa" version="24.6.4" type="device">
+  <diagram id="fp84FqnAGyRuVy0mQefe" name="DFD - Анализы">
+    <mxGraphModel dx="2680" dy="768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-2" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Лечащий&amp;nbsp;&lt;/div&gt;&lt;div&gt;врач&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1620" y="443" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-4" value="&lt;div&gt;&lt;b&gt;Хранилище&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;(Журналы приема)&lt;/b&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="1" vertex="1">
+          <mxGeometry x="-960" y="585" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-6" value="Портал&amp;nbsp;&lt;div&gt;Врача&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1340" y="470" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-9" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Клиент&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1620" y="720" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;" parent="1" source="1mpSsLz0QsfyiwuMeLGV-13" target="1mpSsLz0QsfyiwuMeLGV-17" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1190" y="730" />
+              <mxPoint x="-1190" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="1mpSsLz0QsfyiwuMeLGV-13" target="1mpSsLz0QsfyiwuMeLGV-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-13" value="Appach NiFi" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1240" y="610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-14" value="Tag: Appointment&amp;nbsp;&lt;div&gt;....&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="-1120" y="620" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" parent="1" source="1mpSsLz0QsfyiwuMeLGV-17" target="1mpSsLz0QsfyiwuMeLGV-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-17" value="Портал&amp;nbsp;&lt;div&gt;Клиента&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1290" y="764" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-19" value="&lt;div&gt;1. Может посмотреть&amp;nbsp;&lt;/div&gt;&lt;div&gt;свои записи на прием&lt;/div&gt;&lt;div&gt;2. Может отменить запись&lt;/div&gt;&lt;div&gt;&amp;nbsp;на прием&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1480" y="779" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-21" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.845;entryY=0.43;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;" parent="1" source="1mpSsLz0QsfyiwuMeLGV-6" target="1mpSsLz0QsfyiwuMeLGV-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1500" y="530" as="sourcePoint" />
+            <mxPoint x="-1230" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-22" value="&lt;div&gt;Читает информацию о записях на прием к себе на заданный день&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1492" y="471" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-24" value="&lt;div&gt;Читает информацию&lt;/div&gt;&lt;div&gt;&amp;nbsp;о записях на заданный день&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1370" y="560" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-30" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.008;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="1mpSsLz0QsfyiwuMeLGV-13" target="1mpSsLz0QsfyiwuMeLGV-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1040" y="690" as="sourcePoint" />
+            <mxPoint x="-990" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1mpSsLz0QsfyiwuMeLGV-33" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;1. Назначает тег Appointment для новых записей&lt;/span&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;2. При доступе проверяет, что у запрашивающего достаточно прав на чтение/обновление этих данных&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="-1470" y="602.5" width="220" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="FjtMRAax9p0FZRTVmYDM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;" parent="1" source="FjtMRAax9p0FZRTVmYDM-1" target="FjtMRAax9p0FZRTVmYDM-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FjtMRAax9p0FZRTVmYDM-1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Администратор&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1620" y="870" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FjtMRAax9p0FZRTVmYDM-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" parent="1" source="FjtMRAax9p0FZRTVmYDM-3" target="1mpSsLz0QsfyiwuMeLGV-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FjtMRAax9p0FZRTVmYDM-3" value="Портал Администратора" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-1210" y="890" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OJgnFDmPPqV0mBiWsOPA-3" value="1. Добавляет новую или изменяет запись на прием" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1465" y="890" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OJgnFDmPPqV0mBiWsOPA-4" value="2. Читает записи на прием на завтра (для нотификации клиентов)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1465" y="930" width="210" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
